@@ -49,7 +49,6 @@
 ## Структура проекта
 
 ```text
-├── .github/workflows/build.yml   # GitHub Actions: тесты, сборка APK и публикация релизов
 ├── .github/                      # GitHub Actions, шаблоны issue и PR
 │   ├── workflows/build.yml       # Тесты, сборка APK и публикация релизов
 │   ├── ISSUE_TEMPLATE/           # Формы для баг-репортов и идей
