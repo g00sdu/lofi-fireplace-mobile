@@ -1,0 +1,19 @@
+# Gradle
+.gradle/
+build/
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+local.properties
+
+# Подпись
+*.jks
+*.keystore
+
+# ОС
+.DS_Store
+Thumbs.db
+
+# Логи
+*.log
