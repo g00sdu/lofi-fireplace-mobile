@@ -1,0 +1,13 @@
+# В репозитории всегда LF: Git сам нормализует окончания строк при коммите
+* text=auto
+
+# Скрипты и пакетные файлы
+gradlew text eol=lf
+*.bat text eol=crlf
+
+# Бинарные файлы — без преобразований
+*.jar binary
+*.png binary
+*.jks binary
+*.keystore binary
+*.apk binary
