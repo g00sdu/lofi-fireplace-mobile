@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.LofiFireplace" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/fireplace_bg</item>
+        <item name="android:statusBarColor">@color/fireplace_bg</item>
+        <item name="android:navigationBarColor">@color/fireplace_card</item>
+    </style>
+</resources>
