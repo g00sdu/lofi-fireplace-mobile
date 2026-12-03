@@ -50,9 +50,6 @@
 
 ```text
 ├── .github/workflows/build.yml   # GitHub Actions: тесты, сборка APK и публикация релизов
-
-ЗАМЕНИТЕ ЕЁ НА ЭТИ ШЕСТЬ СТРОК (скопируйте всё, что ниже):
-
 ├── .github/                      # GitHub Actions, шаблоны issue и PR
 │   ├── workflows/build.yml       # Тесты, сборка APK и публикация релизов
 │   ├── ISSUE_TEMPLATE/           # Формы для баг-репортов и идей
