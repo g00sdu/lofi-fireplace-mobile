@@ -1,9 +1,16 @@
-# Lofi Fireplace Mobile
+<div align="center">
+  <img src="app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" alt="Lofi Fireplace Mobile" width="128">
+  <h1>Lofi Fireplace Mobile</h1>
+  <p>
+    <img src="https://img.shields.io/badge/Android-8.0%2B%20(API%2026--35)-3DDC84?logo=android&logoColor=white" alt="Platform">
+    <img src="https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin">
+    <img src="https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
+    <img src="https://img.shields.io/badge/version-1.0.2-orange" alt="Version">
+    <br>
+    <img src="https://github.com/g00sdu/lofi-fireplace-mobile/actions/workflows/build.yml/badge.svg?branch=main" alt="Build">
+  </p>
+</div>
 
-![Platform](https://img.shields.io/badge/Android-8.0%2B%20(API%2026--35)-3DDC84?logo=android&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-2.0.21-7F52FF?logo=kotlin&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?logo=jetpackcompose&logoColor=white)
-![Version](https://img.shields.io/badge/version-1.0.2-orange)
 
 Фоновый YouTube-аудиоплеер для Android — мобильный компаньон настольного **Lofi Fireplace 4.3.1 (Windows)**. Играет музыку, плейлисты и прямые эфиры YouTube при выключенном экране, управляется с экрана блокировки и Bluetooth-гарнитуры и полностью совместим по формату резервных копий (JSON v2) с ПК-версией.
 
@@ -42,19 +49,16 @@
 ## Структура проекта
 
 ```text
-LofiFireplaceMobile/
 ├── .github/workflows/build.yml   # GitHub Actions: тесты, сборка APK и публикация релизов
-├── app/
-│   ├── build.gradle.kts          # Конфигурация Android (minSdk 26, targetSdk 35, Compose, Media3)
-│   └── src/
-│       ├── main/java/com/lofifireplace/mobile/
-│       │   ├── data/             # YouTubeRepository, LibraryData (JSON v2), AppLog, SettingsRepository
-│       │   ├── model/            # Модели треков, плейлистов, режимов и резервной копии
-│       │   ├── service/          # PlaybackService, PlayerController, YoutubeChunkedDataSource
-│       │   └── ui/               # Экраны Jetpack Compose (Player, Queue, Favorites, Settings)
-│       └── test/                 # JUnit 4 тесты основной логики
-├── gradle/wrapper/               # Gradle Wrapper 8.10.2
-└── gradle.properties             # Настройки JVM и Kotlin
+
+ЗАМЕНИТЕ ЕЁ НА ЭТИ ШЕСТЬ СТРОК (скопируйте всё, что ниже):
+
+├── .github/                      # GitHub Actions, шаблоны issue и PR
+│   ├── workflows/build.yml       # Тесты, сборка APK и публикация релизов
+│   ├── ISSUE_TEMPLATE/           # Формы для баг-репортов и идей
+│   └── pull_request_template.md
+├── .gitignore
+├── CONTRIBUTING.md               # Сборка, проверки и правила для PR
 ```
 
 ---
